@@ -1,0 +1,22 @@
+[
+  {
+    "id": "rokaf_fa50",
+    "name": "대한민국 공군 제8전비 FA-50 양산기 (13-001 표준 저시인성)",
+    "texture": "FA50_Livery_rokaf_fa50_2048.png"
+  },
+  {
+    "id": "black_eagles_t50b",
+    "name": "ROKAF 특수비행팀 블랙이글스 (T-50B/FA-50 #1 황금독수리)",
+    "texture": "FA50_Livery_black_eagles_t50b_2048.png"
+  },
+  {
+    "id": "poland_fa50pl",
+    "name": "폴란드 공군 수출형 FA-50GF/PL (5001 체커보드 위장)",
+    "texture": "FA50_Livery_poland_fa50pl_2048.png"
+  },
+  {
+    "id": "golden_eagle_proto",
+    "name": "KAI FA-50 골든이글 롤아웃 시제기 도색",
+    "texture": "FA50_Livery_golden_eagle_proto_2048.png"
+  }
+]
